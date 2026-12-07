@@ -1,0 +1,6 @@
+requests>=2.31.0
+pymysql>=1.1.0
+
+# 分析 + 出图（analysis.py / viz.py 需要）
+pandas>=2.0
+matplotlib>=3.7
